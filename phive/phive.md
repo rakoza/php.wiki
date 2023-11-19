@@ -4,7 +4,13 @@ https://phar.io/
 
 > Install phar distributed PHP applications with easy.
 
-Install phive
+### How it works
+
+PHIVE makes installation easy by providing a means to resolve the given alias to an actual download location, including the verification of the certificate supplied by the server. Once downloaded, the archive’s SHA1, SHA256 or SHA512 hash is verified as well as its OpenPGP/GnuPG signature.
+
+Instead of re-downloading the same phar multiple times, the archive is kept at a shared location (by default in ~/.phive) and only a symbolic link is created for the project. You can of course also explicitly request a copy of the phar to be made in favor of symbolic links (use --copy).
+
+### Installation
 ```sh
 wget -O phive.phar https://phar.io/releases/phive.phar
 wget -O phive.phar.asc https://phar.io/releases/phive.phar.asc
@@ -14,7 +20,7 @@ chmod +x phive.phar
 sudo mv phive.phar /usr/local/bin/phive
 ```
 
-How to use
+### Usage
 ```sh
 # List all available packages
 phive list
