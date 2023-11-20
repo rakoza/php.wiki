@@ -11,8 +11,12 @@
 **Static analysis tools** are for finding errors in PHP applications without running the code.
 
 [PSALM](psalm)\
-[PHPSTAN](phpstan)\
+[PHPSTAN](phpstan)
 
 ## Language
 
 [Type decalarations](type_declarations)
+
+## Sublime
+
+https://intelephense.com/
