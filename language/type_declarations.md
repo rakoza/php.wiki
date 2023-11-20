@@ -13,8 +13,8 @@ declare(strict_types=1);
 
 The declare construct is used to set execution directives for a block of code. The syntax of declare is similar to the syntax of other flow control constructs:
 
-> declare (directive)
->    statement
+ declare (directive)\
+    statement
 
 The directive section allows the behavior of the declare block to be set.
 
