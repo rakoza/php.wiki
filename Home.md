@@ -13,9 +13,23 @@
 [PSALM](psalm)\
 [PHPSTAN](phpstan)
 
+**Debugger**
+
+[PECL](pecl)\
+[XDEBUG](xdebug)
+
 ## Language
 
 [Type decalarations](type_declarations)
+
+## PHP evolution
+
+#### 5.0
+
+#### 7.0
+
+#### 8.0
+
 
 ## Sublime
 
